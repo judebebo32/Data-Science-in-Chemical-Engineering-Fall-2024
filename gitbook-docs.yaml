@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: "CHEG 472: Data Science in Chemical Engineering"
+  structure:
+    - type: space
+      key: space-cheg472-course-book
+      title: CHEG 472 Course Book
+      path: course
+      default: true
+      content:
+        directory: ./
